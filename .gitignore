@@ -179,3 +179,13 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# .gitignore (맨 아래에 추가)
+
+# API 키
+.env
+
+# 실행하면서 생기는 파일
+data/*.log
+data/conversations/
+evals/results/
