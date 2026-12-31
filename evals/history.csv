@@ -1,0 +1,19 @@
+﻿시각,label,문항 수,설정,hit,mrr,recall,초
+2026-12-15 10:32,v0.3-vector,11,k=4,0.909,0.864,0.848,0.33
+2026-12-15 11:06,v0.3-vector,27,k=4,0.889,0.821,0.864,0.31
+2026-12-15 11:16,v0.3-k2,27,k=2,0.815,0.796,0.790,0.30
+2026-12-16 09:19,v0.3-vectoer,32,k=4,0.875,0.802,0.854,0.42
+2026-12-16 16:09,v0.4-vector-rewrite,32,k=4 search=vector rewrite=rewrite,1.000,0.880,0.953,1.70
+2026-12-16 16:10,v0.4-hybrid-rewrite,32,k=4 search=hybrid rewrite=rewrite,1.000,0.964,0.964,1.68
+2026-12-16 16:12,v0.4-hybrid-multi,32,k=4 search=hybrid rewrite=multi,1.000,0.945,0.979,2.02
+2026-12-17 11:11,v0.4-hybrid-flash,32,k=4 search=hybrid rewrite=none reranker=flashrank,0.281,0.195,0.255,1.37
+2026-12-17 11:13,v0.4-hybrid-ce,32,k=4 search=hybrid rewrite=none reranker=cross-encoder,1.000,0.964,0.964,4.27
+2026-12-17 11:16,v0.4-hybrid-rewrite-flash,32,k=4 search=hybrid rewrite=rewrite reranker=flashrank,0.312,0.190,0.276,3.40
+2026-12-17 11:20,v0.4-hybrid-rewrite-ce,32,k=4 search=hybrid rewrite=rewrite reranker=cross-encoder,1.000,0.969,0.964,6.19
+2026-12-17 11:48,v0.4-ce-fetch6,32,k=4 search=hybrid rewrite=none reranker=cross-encoder,1.000,0.964,0.964,4.58
+2026-12-17 16:26,v0.4-r-vector,35,k=4 search=vector rewrite=none reranker=none,0.886,0.833,0.867,0.29
+2026-12-17 16:29,v0.4-r-header,35,k=4 search=vector rewrite=none reranker=none,0.886,0.829,0.867,0.30
+2026-12-17 16:30,v0.4-r-hybrid,35,k=4 search=hybrid rewrite=none reranker=none,0.971,0.886,0.938,0.30
+2026-12-17 16:32,v0.4-r-hybrid-rewrite,35,k=4 search=hybrid rewrite=rewrite reranker=none,1.000,0.931,0.981,1.80
+2026-12-17 16:35,v0.4-r-hybrid-ce,35,k=4 search=hybrid rewrite=none reranker=cross-encoder,1.000,0.967,0.967,5.06
+2026-12-17 16:40,v0.4-r-hybrid-rewrite-ce,35,k=4 search=hybrid rewrite=rewrite reranker=cross-encoder,1.000,0.967,0.967,6.43

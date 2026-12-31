@@ -17,7 +17,12 @@ chain = prompt | llm | StrOutputParser()  # 앞 단계의 출력이 다음 단�
 print(chain.invoke({"question": "반차가 뭐야?"}))
 
 # ② batch — 여러 개를 한 번에 (동시에 보낸다)
-for answer in chain.batch([{"question": "병가가 뭐야?"}, {"question": "공가가 뭐야?"}]):
+for answer in chain.batch([
+    {"question": "병가가 뭐야?"},
+    {"question": "공가가 뭐야?"},
+    {"question": "경조 휴가가 뭐야?"},
+    {"question": "재택 근무가 뭐야?"},
+]):
     print("-", answer)
 
 # ③ stream — 만들어지는 대로 조금씩 받기
